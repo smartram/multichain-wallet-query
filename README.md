@@ -6,7 +6,8 @@ A command-line tool to check cryptocurrency wallet balances for Bitcoin and Ethe
 
 - ✅ Bitcoin wallet balance checking (via Blockchain.com API)
 - ✅ Ethereum wallet balance checking (via Public RPC endpoints)
-- 🔜 Ethereum L2 support (Optimism, Arbitrum, Base) - Coming in PRs
+- ✅ Ethereum L2 support (Polygon, Arbitrum, Base) -
+- ✅ Tron.
 
 ## Installation
 
